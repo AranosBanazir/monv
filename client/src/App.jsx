@@ -23,8 +23,17 @@ function App() {
 
   return (
     <>
-   
-   
+  {
+    test.map((i, index)=>{
+      return (
+        <div key= {index} >
+            <p>
+              {i}
+            </p>
+        </div>
+      )
+    })
+  }
     </>
   )
 }
